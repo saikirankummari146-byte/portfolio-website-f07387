@@ -1,6 +1,6 @@
 # Saikiran Kummari — Portfolio
 
-Personal portfolio for Saikiran Kummari, Cloud & Infrastructure Engineer (AWS · Linux & Windows Server · VMware · Docker · GitLab CI/CD). It serves two audiences from one page:
+Personal portfolio for Saikiran Kummari, Cloud & Infrastructure Engineer (AWS · Linux & Windows Server · VMware · Docker · GitLab CI/CD). It serves two audiences from one page: 
 
 - **Recruiters and hiring managers**: a quick summary, the experience timeline, skills, education and a downloadable CV.
 - **Freelance clients**: the services on offer, how engagements work (least-privilege access, written handover) and a project enquiry form.
